@@ -1,5 +1,10 @@
-﻿
-
+﻿// Things to improve
+//enter and exit methods can be improved by using a dictionary to track parked vehicles and their corresponding parking spots, allowing for faster lookups and more efficient management of parking space availability. Additionally, implementing a reservation system for parking spots could enhance user experience by allowing drivers to book spots in advance, reducing the likelihood of full occupancy and improving overall parking lot efficiency.
+// Ensure every class is responsible for its own data and behavior,e.g ParkingLotService adhering to the Single Responsibility Principle. For instance, the ParkingLotService class should focus solely on managing parking lot operations, while the ParkingSpot class should handle its own state and behavior related to parking spot management. This separation of concerns will lead to cleaner, more maintainable code.
+//Steps
+//Get it working
+//review every class and method to ensure they adhere to the Single Responsibility Principle, making sure each class has a clear
+// and you can seperate them using Dependency Injection if needed. For example, the ParkingLotService class should only be responsible for managing parking lot operations, while the ParkingSpot class should handle its own state and behavior related to parking spot management. This separation of concerns will lead to cleaner, more maintainable code.
 //parkingspot
 ParkingSpot yamalParkingSpot = new ParkingSpot(1,"Yamal", ParkingSpotSize.Small);
 ParkingSpot pedriParkingSpot = new ParkingSpot(2, "Pedri", ParkingSpotSize.Small);
@@ -63,6 +68,8 @@ ParkingLotService.Enter(vehicle9, laliga);
 ParkingLotService.Enter(vehicle10, laliga);
 //ParkingLotService.ShowUnAvailableSpots(laliga);
 //ParkingLotService.ShowAvailableSpots(laliga);
+
+
 public class ParkingLotService
 {
     public void Enter(Vehicle vehicle, ParkingLot parkingLot)
